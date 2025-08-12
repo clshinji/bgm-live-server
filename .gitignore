@@ -166,3 +166,4 @@ music/*.ogg
 # Cache files
 cache/
 .cache/
+.aws
