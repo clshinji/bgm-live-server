@@ -1,0 +1,168 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# SSH Keys and Certificates
+.ssh/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Audio/Video processing temporary files
+*.tmp
+*.temp
+
+# Streaming/Broadcasting temporary files
+stream_*
+broadcast_*
+recording_*
+
+# FFmpeg temporary files
+ffmpeg_*
+*.ffmpeg
+
+# YouTube/Streaming credentials and configs
+youtube_credentials.json
+streaming_config.json
+broadcast_settings.json
+
+# Music directory management
+# Track the music directory itself but exclude subdirectories and media files
+music/*/
+music/*.mp3
+music/*.mp4
+music/*.wav
+music/*.flac
+music/*.avi
+music/*.mov
+music/*.wmv
+music/*.m4a
+music/*.aac
+music/*.ogg
+
+# Media files in any location (except assets folder)
+*.mp3
+*.wav
+*.flac
+*.avi
+*.mov
+*.wmv
+*.m4a
+*.aac
+*.ogg
+
+# MP4 files everywhere except in assets folder
+*.mp4
+!assets/*.mp4
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# System files
+*.sys
+*.dll
+*.exe
+
+# Archive files
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.tar.bz2
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache files
+cache/
+.cache/
