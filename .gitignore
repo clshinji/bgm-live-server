@@ -167,3 +167,6 @@ music/*.ogg
 cache/
 .cache/
 .aws
+
+# Local memo files
+docs/memo.md
