@@ -97,10 +97,16 @@ sudo -u tunenest systemctl --user enable --now bgm-playlist.path
 ### サービス制御
 ```bash
 # サービス状態確認
-sudo -u tunenest systemctl --user status bgm-*
+sudo -u tunenest systemctl --user status bgm-player.service bgm-sink.service bgm-playlist.path
 
 # サービス再起動
 sudo -u tunenest systemctl --user restart bgm-player.service
+
+# systemd設定編集
+sudo -u tunenest vim ~/.config/systemd/user/bgm-player.service
+
+# 設定変更後のリロード
+sudo -u tunenest systemctl --user daemon-reload
 
 # ログ確認
 sudo -u tunenest tail -f /home/tunenest/bgm-live/logs/playlist_build.log

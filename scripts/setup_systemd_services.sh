@@ -49,7 +49,7 @@ After=default.target
 [Service]
 Type=simple
 # %t は /run/user/UID に展開。--idle=yes で常駐させ、playlist の差し替えに対応
-ExecStart=/usr/bin/mpv --no-video --idle=yes --input-ipc-server=%t/mpv-bgm.sock --loop-playlist=inf $BGM_DIR/playlist.m3u
+ExecStart=/usr/bin/mpv --no-video --idle=yes --input-ipc-server=%t/mpv-bgm.sock --loop-playlist=inf --shuffle $BGM_DIR/playlist.m3u
 Restart=always
 RestartSec=2
 
